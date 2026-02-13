@@ -1,0 +1,67 @@
+Privacy Policy
+
+Effective Date: 13 February 2026
+App Name: BP Tracker
+
+Overview
+
+BP Tracker respects your privacy. This app is designed to store your health data securely on your device only. We do not collect, transmit, or store your personal data on external servers.
+
+Information We Access
+Camera
+
+The app may request access to your device camera to allow you to capture readings from your blood pressure monitor.
+
+Images are processed locally on your device.
+
+Images are not uploaded or stored on external servers.
+
+We do not use the camera for any other purpose.
+
+Location
+
+The app may request access to your location to allow you to tag readings with a geographic location.
+
+Location data is stored only on your device.
+
+Location data is not shared or transmitted externally.
+
+You may disable location permissions at any time in your device settings.
+
+Health & Entry Data
+
+Any readings, notes, tags, reminders, or other information you enter into the app:
+
+Are stored locally on your device.
+
+Are not transmitted to us or any third party.
+
+Are not used for analytics, advertising, or tracking.
+
+Data Storage
+
+All app data is stored locally on your device using your device’s secure storage mechanisms.
+We do not operate cloud servers for this app.
+
+If you choose to export data (e.g., CSV export), the exported file is created locally on your device and handled according to your device’s file-sharing settings.
+
+Third-Party Services
+
+This app does not use third-party analytics, advertising networks, or external tracking services.
+
+Data Security
+
+Because all data is stored locally, the security of your information depends on the security settings of your device (e.g., passcode, biometric lock).
+
+Children’s Privacy
+
+This app does not knowingly collect any personal information from children. Since no data is collected by us, there is no transmission of children’s data.
+
+Changes to This Policy
+
+We may update this Privacy Policy from time to time. Updates will be reflected within the app.
+
+Contact
+
+If you have any questions about this Privacy Policy, you may contact:
+pgodel@gmail.com
